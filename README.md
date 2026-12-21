@@ -810,7 +810,7 @@ The **Workshop** has three areas: **Crafting**, **Material Exchange** (sell loot
 | Reinforcement | 5 Shell, 5 Scale, 5 Pincer |
 | Dye | 5 Ghost Dust, 5 Feather |
 | Leather | 5 Shed Skin, 5 Wing |
-| Fastener | 5 Horn, 5 Claw, 5 Fang, 5 Tusk, 5 Metal |
+| Fastener | 5 Horn, 5 Claw, 5 Fang, 5 Tusk, 1 Metal |
 
 **Others** (cost: 100 PD each)
 
@@ -863,8 +863,8 @@ A Button carries **one perk**. Socket buttons into a Cap (Enhancement → Attach
 | **Rare** | 15% | 25% |
 | **Epic** | 8% | 15% |
 | **Legendary** | 2% | 5% |
-| **Cap cost** | 5,000 PD + 5 each of Stuff, Reinforcement, Dye, Leather, Fastener | 10,000 PD + 10 each of the same + **3 Lucky Eggs** |
-| **Button cost** | 5,000 PD + 5 each of Metal, Reinforcement, Dye, Fastener | 10,000 PD + 10 each of the same + **3 Lucky Eggs** |
+| **Cap cost** | 5,000 PD + 2 each of Stuff, Reinforcement, Dye, Leather, Fastener | 10,000 PD + 5 each of the same + **1 Lucky Eggs** |
+| **Button cost** | 5,000 PD + 2 each of Metal, Reinforcement, Dye, Fastener | 10,000 PD + 5 each of the same + **1 Lucky Eggs** |
 
 Lucky Eggs come from helping **Injured Pokémon** in the Safari. Inventory limits: **20 Caps, 60 Buttons.**
 
