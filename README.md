@@ -560,20 +560,20 @@ Three things wait at the entrance map. Talk to them with Space/touch.
 #### Helpers at the entrance
 
 **Diglett – Dig minigame (once per expedition)**
-- A 6×6 dirt field with **6 hidden items**. Tap a spot to dig. You have **6 digs**.
-- Hidden items: **Chest**, **Coin (5,000 PD)**, **10 Charm Shards**, **1 Charm Stone**, **10 Fossils**, **10 Artifacts**.
-- A **Chest** always gives PD (50–500) plus 1 random item (2 / 5 / 10 / 15 of Fossils, Artifacts, Cells, Cores or Charm Shards) and a 25% chance of a second one.
+- A 6×6 dirt field with **7 hidden items**. Tap a spot to dig. You have **3 digs**.
+- Hidden items: **Chest**, **Coin (5,000 PD)**, **10 Charm Shards**, **10 Gimmicoins**, **10 Stoneplate Fragments**, **10 Fossils**, **10 Artifacts**.
+- A **Chest** always gives PD (500–2500) plus 1 random item (2 / 5 / 10 / 15 of Fossils, Artifacts, Cells, Cores, Gimmicoins, Stoneplate Fragments or Charm Shards) and a 25% chance of a second one.
 - You can close the window early and keep what you found.
 - **Everything from Diglett is yours immediately, even if you quit later.** (Good for money, see [Tips](#tips).)
 
 **Hiker (Hiker's Nightmare) – Map puzzle**
 - A 5×5 map picture is shuffled **and rotated**. Tap one tile, then another to **swap** them, or press **↻ Rotate** to turn the selected tile 90°.
 - Solve it so every tile is in place and upright (keyboard: arrows/WASD move, Space selects, R rotates).
-- Reward (random): 8 Fossils, 5 Artifacts, 4 Cells, 2 Cores or 6 Charm Shards.
+- Reward (random): 15 Fossils, 10 Artifacts, 15 Cells, 10 Cores, 10 Gimmicoins, 10 Stoneplate Fragments or 15 Charm Shards.
 
 **Elder – Pokémon Quiz**
 - You see a Pokédex description. Pick the correct Pokémon out of **4 names**.
-- Correct: a random reward (5 Fossils, 3 Cells, 2 Cores, 5 Charm Shards or 5 Artifacts). Wrong: nothing.
+- Correct: a random reward (5 Fossils, 5 Cells, 3 Cores, 5 Charm Shards, 3 Gimmicoins, 3 Stoneplate Fragments or 3 Artifacts). Wrong: nothing.
 
 ### 2. The Ruins
 After the entrance you enter a chain of connected rooms: start room → rooms and passages with **dead ends** (extra loot) and rare **treasure rooms** → the **final room with the Boss**. Each door leads to a new floor of the chain, so look for the exits on every map.
@@ -763,7 +763,7 @@ A turn-based board game on **19 hexagons**. Both you and Plum own **one stone of
 | Craft | Cost |
 |---|---|
 | **Shiny Charm** | 10 Charm Stones, 5 Rainbow Feathers, 5 Rainbow Apricorns, 10 Rainbow Scales |
-| **Rein of Unity / DNA-Splicers / N-Solarizer / N-Lunarizer** | each: 100 Artifacts, 500 Charm Shards, 500 Nuggets |
+| **Rein of Unity / DNA-Splicers / N-Solarizer / N-Lunarizer** | each: 200 Artifacts, 500 Charm Shards, 1000 Nuggets |
 | **Charm Stone** | 1,000 Charm Shards |
 | **Stoneplate** | 500 Stoneplate Fragments, 150 Artifacts |
 | **PokéBall** | 1 Red + 1 Brown Apricorn, 1 Iron Chunk, 1 Tumblestone |
@@ -772,11 +772,11 @@ A turn-based board game on **19 hexagons**. Both you and Plum own **one stone of
 | **Master Ball** | 5 Rainbow Apricorns, 500 Brown Apricorns, 500 Iron, 500 Tumblestone |
 | **Mega Stone** | 2,500 Meteorite Shards, 1,000 Research Data, 2,500 Nuggets + the matching Mega DNA |
 | **Mode Stone** | 1,500 Meteorite Shards, 500 Research Data, 1,500 Nuggets |
-| **Basic Revive** | 40 Fossils, 5 Artifacts, 20 Nuggets |
-| **Advanced Revive** | 100 Fossils, 10 Artifacts, 50 Nuggets |
-| **Zygarde-10** | 250 Cells, 25 Cores, 50 Nuggets |
-| **Zygarde-50** | 500 Cells, 75 Cores, 250 Nuggets |
-| **Zygarde-Complete** | 1,000 Cells, 150 Cores, 500 Nuggets |
+| **Basic Revive** | 20 Fossils, 1 Artifacts, 20 Nuggets |
+| **Advanced Revive** | 50 Fossils, 5 Artifacts, 50 Nuggets |
+| **Zygarde-10** | 100 Cells, 25 Cores, 50 Nuggets |
+| **Zygarde-50** | 250 Cells, 75 Cores, 250 Nuggets |
+| **Zygarde-Complete** | 500 Cells, 150 Cores, 500 Nuggets |
 
 **Fusions**
 
@@ -817,7 +817,7 @@ The **Workshop** has three areas: **Crafting**, **Material Exchange** (sell loot
 | Item | Needs | Used for |
 |---|---|---|
 | Badge | 25 Iron Chunks, 3 Fur, 3 Wool | Gym challenges |
-| Ancient Key | 25 Iron Chunks, 25 Nuggets | Locked doors in Expeditions |
+| Ancient Key | 25 Iron Chunks, 25 Nuggets, 3 Ghost Dust | Locked doors in Expeditions |
 | Teleport Stone | 3 Feather, 3 Wing, 25 Tumblestone | Abra teleports in Expeditions |
 
 ### Trainer Caps
@@ -1091,14 +1091,14 @@ Quick lookup: where do I get it and what is it for?
 
 | Resource | Where to get it | Used for |
 |---|---|---|
-| **Charm Shard** | Loot, Dig, quizzes, puzzles, Rescue Mission | Charm Stone, fusion items |
-| **Charm Stone** | Dig, Legendary Enemy, Construction Unit (1,000 Charm Shards) | Shiny Charm, Lure |
-| **Fossils** | Loot, Dig, quizzes | Fossil Unit |
-| **Artifacts** | Loot, Dig, Raiders | Fusion items, Stoneplate |
-| **Zygarde Cells / Cores** | Loot, quizzes, Raiders | Reassembly Unit |
-| **Stoneplate Fragment** | Loot, Raiders | Stoneplate (500) |
+| **Charm Shard** | Loot, Dig, quizzes, puzzles, Rescue Mission, Raiders | Charm Stone, fusion items |
+| **Charm Stone** | Legendary Enemy, Construction Unit (1,000 Charm Shards) | Shiny Charm, Lure |
+| **Fossils** | Loot, Dig, quizzes, puzzles, Raiders | Fossil Unit |
+| **Artifacts** | Loot, Dig, quizzes, puzzles, Raiders | Fusion items, Stoneplate |
+| **Zygarde Cells / Cores** | Loot, quizzes, puzzles, Raiders | Reassembly Unit |
+| **Stoneplate Fragment** | Loot, Dig, quizzes, puzzles, Raiders | Stoneplate (500) |
 | **Stoneplate** | Construction Unit, Legendary Enemy (Expedition) | Opens the Ancient Socket |
-| **Gimmicoin** | Loot, Raiders | Gholdengo, Unown redeem |
+| **Gimmicoin** | Loot, Dig, quizzes, puzzles, Raiders | Gholdengo, Unown redeem |
 | **Teleport Stone** | Workshop, Quiz, Raiders, Legendary Enemy | Abra teleports |
 | **Ancient Key** | Workshop, Quiz, Raiders, Legendary Enemy | Locked doors |
 | **Meteorite Shards** | Raid battles | Mega/Mode Stones |
